@@ -8,19 +8,19 @@
 
 Просто отправьте другому агенту Antigravity ссылку на этот репозиторий и напишите:
 
-> «Установи плагин `gost-word-kit` из `<URL_РЕПОЗИТОРИЯ>` по инструкции из `README.md` и настрой все зависимости, чтобы всё работало.»
+> «Установи плагин `gost-word-kit` из `https://github.com/nyxtral/gost-word-kit.git` по инструкции из `README.md` и настрой все зависимости, чтобы всё работало.»
 
 ### Инструкция для агента Antigravity (выполнять по шагам)
 
 1. Клонируйте репозиторий во временную папку или сразу в каталог плагинов Antigravity:
    - **Windows:**
      ```powershell
-     git clone <URL_РЕПОЗИТОРИЯ> "$env:USERPROFILE\.gemini\config\plugins\gost-word-kit"
+     git clone https://github.com/nyxtral/gost-word-kit.git "$env:USERPROFILE\.gemini\config\plugins\gost-word-kit"
      powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.gemini\config\plugins\gost-word-kit\install.ps1"
      ```
    - **macOS / Linux:**
      ```bash
-     git clone <URL_РЕПОЗИТОРИЯ> ~/.gemini/config/plugins/gost-word-kit
+     git clone https://github.com/nyxtral/gost-word-kit.git ~/.gemini/config/plugins/gost-word-kit
      bash ~/.gemini/config/plugins/gost-word-kit/install.sh
      ```
 2. Проверьте итоговый вывод `Verification summary`:

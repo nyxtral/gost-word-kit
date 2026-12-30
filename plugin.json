@@ -3,6 +3,7 @@
   "displayName": "ГОСТ Word & Курсовые (ГУАП)",
   "description": "Полный набор для написания, редактуры и оформления курсовых и ВКР в Microsoft Word по ГОСТ 7.32-2017 и требованиям ГУАП: создание и XML-правка .docx, нативные формулы OMML, снятие ИИ-штампов.",
   "version": "1.0.0",
+  "repository": "https://github.com/nyxtral/gost-word-kit",
   "suggestedPrompts": [
     "Оформи курсовую работу в .docx строго по ГОСТ 7.32-2017",
     "Конвертируй все текстовые и LaTeX-формулы в .docx в нативные формулы Word (OMML)",
