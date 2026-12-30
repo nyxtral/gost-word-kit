@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+unpacked/
+*.docx
+*.doc
+*.pdf
+page-*.jpg
+.DS_Store
+Thumbs.db
